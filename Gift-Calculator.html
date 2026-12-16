@@ -212,20 +212,183 @@ const hero=`<svg aria-hidden="true" class="hero" viewBox="0 0 150 105" fill="non
 
 $('#edit').innerHTML=icon(15);
 const gift=(name,price,tags,who=[],notes='',link='',image='')=>({name,price,tags,who,notes,link,image});
-const starter={theme:'birthday',items:[
- gift('Strawberry matcha latte',7,[3],[0,2,4],'Iced, with oat milk please!'),
- gift('Fluffy cloud socks',10,[0,4],[2,3,4],'Powder blue or baby pink.'),
- gift('A handwritten letter',1,[0],[0,1,3],'Tell me about a favorite memory of us.'),
- gift('Rose tinted lip balm',16,[1,4],[0,2,4],'A sheer pink shade.'),
- gift('A mystery paperback',18,[2],[0,2,3,4],'Pick a story you loved.'),
- gift('Little bakery date',24,[3],[0,1],'Two pastries and time together.'),
- gift('Blush teddy bear',29,[0],[0,1,2],'The softer the better!'),
- gift('Canvas book tote',34,[2,4],[2,3,4],'Cream with a zip pocket.'),
- gift('Charm necklace',49,[1],[0,1,3],'Silver with a tiny star.'),
- gift('Pottery workshop',65,[2],[0,1,2]),
- gift('A cozy reading blanket',82,[0,2],[1,3]),
- gift('Instant film camera',135,[2,4],[0,1,3],'Pastel blue, with a pack of film.')
-]};
+const starter={{
+  "theme": "holiday",
+  "items": [
+    {
+      "name": "Kindle+/Kindle Gift Card",
+      "price": 35,
+      "tags":,
+      "who":,
+      "notes": "I don't need a device, just a subscription or gift card to amazon or barnes and noble. • Kindle+ and costs $11.99/month. Since Amazon does not sell a standalone 3-month prepaid gift card (prepaid plans start at 6 months for ~$57.55), the easiest option for 2–3 months is a $25 or $35 Amazon Gift Card so you can pay monthly and cancel anytime.",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Book Bouquet",
+      "price": 75,
+      "tags":,
+      "who":,
+      "notes": "Search it up on Pinterest or just get me a gift card!! • tandard BookTok paperbacks run about $12–$18 each, so a custom bouquet with 3 to 5 books typically lands around $65–$85 on Etsy (including floral wrapping). Alternatively, a $60–$75 Barnes & Noble gift card easily covers 3 to 5 popular paperbacks in-store.",
+      "link": "https://barnesandnoble.com",
+      "image": "https://google.com"
+    },
+    {
+      "name": "Cute, Soft, & Comfy Pjs",
+      "price": 25,
+      "tags":,
+      "who":,
+      "notes": "Light colors like blue or pink, target/aerie. Target's Auden Cloud Knit pajama sets are widely loved for being super soft and sit right at $30–$35. Aerie’s Real Soft or Flannel pajama sets are higher quality and retail around $45–$50 per piece, though they frequently go on sale for $25–$30 per piece.",
+      "link": "https://ae.com",
+      "image": "https://pinimg.com"
+    },
+    {
+      "name": "Minamalistic Drop Waist stretchy Skirt",
+      "price": 30,
+      "tags":,
+      "who":,
+      "notes": "A color I can wear with anything make sure it's floor length and typically runs $25–$35 on Amazon or around $35–$40 at stores like Abercrombie, Hollister, or Princess Polly.",
+      "link": "https://hollisterco.com",
+      "image": "https://pinimg.com"
+    },
+    {
+      "name": "Low Rise Jeans",
+      "price": 50,
+      "tags":,
+      "who":,
+      "notes": "PacSun is one of the best spots for trending low-rise baggy and straight-leg jeans (like their Casey or Kaia lines)—they retail around $65–$70 and often run sales around $45–$55. American Eagle and Levi’s are also great for durable, 100% cotton denim in the $60–$80 range.",
+      "link": "https://ae.com",
+      "image": "https://pinimg.com"
+    },
+    {
+      "name": "Crescent Bag that's Elegant",
+      "price": 30,
+      "tags":,
+      "who":,
+      "notes": "any bag these styles but color only beige, brown, black, and white. •  TJ Maxx and Marshalls are unbeatable for finding real leather or designer-brand bags (like Steve Madden, Coach, or Kate Spade) marked down to $30–$50. If you want to order online with easy returns, Target’s A New Day and Universal Thread lines have very sturdy faux-leather and suede shoulder bags for $25–$35.",
+      "link": "https://pinimg.com",
+      "image": "https://pinimg.com"
+    },
+    {
+      "name": "Starbucks Gift Card",
+      "price": 25,
+      "tags":,
+      "who":,
+      "notes": "",
+      "link": "https://starbucks.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Viral Aesthetic Gift Basket (Burr Basket)",
+      "price": 65,
+      "tags":,
+      "who":,
+      "notes": "• covers a cute woven basket + 4 to 5 trending items like a plush blanket, lip gloss/oil, fuzzy socks, candle, and favorite snacks)",
+      "link": "https://target.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Jewelry & Hair Pieces Set",
+      "price": 35,
+      "tags":,
+      "who":,
+      "notes": "(covers 1–2 tarnish-resistant jewelry pieces + a set of cute claw clips, hairbands, or silk scrunchies)",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Noise-Canceling Wireless Headphones",
+      "price": 80,
+      "tags":,
+      "who":,
+      "notes": "(reliable mid-range options like Sony WH-CH720N, JBL, or Soundcore Space One sit around $80–$130; if you want top-tier Apple AirPods Max or Bose QuietComfort, bump this to $250–$450)",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Jellycat Plush (Medium Bashful Bunny)",
+      "price": 25,
+      "tags":,
+      "who":,
+      "notes": "(standard medium Jellycats like the Bashful Bunny or smaller Amuseables cost $28–$40; larger sizes run $50–$65)",
+      "link": "https://jellycat.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Flattering V-Neck Top & A-Line / Wide-Leg Foldover Bottoms Set",
+      "price": 35,
+      "tags":,
+      "who":,
+      "notes": "(covers a good-quality top + skirt or trousers from stores like Abercrombie, Hollister, or Target)",
+      "link": "https://princesspolly.com",
+      "image": "https://google.com"
+    },
+    {
+      "name": "Shell-Shaped Hollow Air Cushion Comb Set",
+      "price": 10,
+      "tags":,
+      "who":,
+      "notes": "its 2 brushes",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "• Converse Chuck Taylor All Star Lift Platform High Top (Black/white)",
+      "price": 80,
+      "tags":,
+      "who":,
+      "notes": "",
+      "link": "https://converse.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "White Fox Hoodie",
+      "price": 65,
+      "tags":,
+      "who":,
+      "notes": "neutral colors",
+      "link": "https://whitefoxboutique.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Octobuddy Phone Mount",
+      "price": 15,
+      "tags":,
+      "who":,
+      "notes": "clear if possible if not green/pink/blue but pastel or light colored",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "K18 Biomimetic Hairscience AirWash™ Dry Shampoo (Full Size 118ml)",
+      "price": 48,
+      "tags":,
+      "who":,
+      "notes": "",
+      "link": "https://sephora.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Cyperus Rotundus Oil (60 ml — Largest Bottle Size)",
+      "price": 15,
+      "tags":,
+      "who":,
+      "notes": "",
+      "link": "https://amazon.com",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Arencia Vitamin C Booster Shot Serum (30ml)",
+      "price": 18,
+      "tags":,
+      "who":,
+      "notes": "",
+      "link": "https://arencia.us",
+      "image": "https://gstatic.com"
+    },
+    {
+      "name": "Arencia Fresh Rosehip Rice Mochi Cleanser (Full Size 120g)",
+  };
 const key='wishcalc.v1',pinKey=key+'.pin',hostKey=key+'.host';
 let data,shared=false,quiz,step=0,current,seen=[],timeout,session=0;
 const price=n=>'$'+n.toFixed(2).replace(/\.00$/,'');
