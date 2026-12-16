@@ -212,7 +212,7 @@ const hero=`<svg aria-hidden="true" class="hero" viewBox="0 0 150 105" fill="non
 
 $('#edit').innerHTML=icon(15);
 const gift=(name,price,tags,who=[],notes='',link='',image='')=>({name,price,tags,who,notes,link,image});
-const starter={{
+const starter = {
   "theme": "holiday",
   "items": [
     {
@@ -387,8 +387,187 @@ const starter={{
       "image": "https://gstatic.com"
     },
     {
-      "name": "Arencia Fresh Rosehip Rice Mochi Cleanser (Full Size 120g)",
-  };
+"name": "Arencia Fresh Rosehip Rice Mochi Cleanser (Full Size 120g)",
+"price": 20,
+"tags":,
+"who":,
+"notes": "",
+"link": "arencia.us",
+"image": "gstatic.com"
+},
+{
+"name": "Anua Azelaic Acid 10 + Hyaluron Redness Soothing Serum (30ml)",
+"price": 28,
+"tags":,
+"who":,
+"notes": "",
+"link": "anua.com",
+"image": "gstatic.com"
+},
+{
+"name": "K18 Leave-In Molecular Repair Hair Mask (150 ml)",
+"price": 60,
+"tags":,
+"who":,
+"notes": "",
+"link": "sephora.com",
+"image": "gstatic.com"
+},
+{
+"name": "Olaplex No. 7 Bonding Hair Oil (60ml Size)",
+"price": 50,
+"tags":,
+"who":,
+"notes": "",
+"link": "sephora.com",
+"image": "gstatic.com"
+},
+{
+"name": "Herbal Usman Grass Triangle Shampoo Bar (Value Multi-Pack / 2–4 Bars)",
+"price": 16,
+"tags":,
+"who":,
+"notes": "",
+"link": "amazon.com",
+"image": "gstatic.com"
+},
+{
+"name": "Tru Fru Frozen Strawberries Milk Chocolate",
+"price": 5,
+"tags":,
+"who":,
+"notes": "",
+"link": "",
+"image": "gowish.com"
+},
+{
+"name": "Lymphatic Contour Face Brush for Lymphatic Drainage, Sculpting",
+"price": 8,
+"tags":,
+"who":,
+"notes": "",
+"link": "amazon.com",
+"image": "gowish.com"
+},
+{
+"name": "SKIMS Fits Everybody Square Neck Bodysuit",
+"price": 50,
+"tags":,
+"who":,
+"notes": "",
+"link": "skims.com",
+"image": "imgix.net"
+},
+{
+"name": "SKIMS Cotton Jersey Foldover Mini Skort",
+"price": 50,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://skims.com",
+"image": "gstatic.com"
+},
+{
+"name": "SKIMS Sleep Lace Cami And Pant Sleep Set",
+"price": 68,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://skims.com",
+"image": "gstatic.com"
+},
+{
+"name": "SKIMS Cotton Jersey Off The Shoulder Top",
+"price": 44,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://skims.com",
+"image": "gstatic.com"
+},
+{
+"name": "Venom's Pheromone Scent Collection Perfume Oil",
+"price": 25,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://venomscent.com",
+"image": "gstatic.com"
+},
+{
+"name": "Sincerely Yours So Soft Daily Barrier Lightweight Moisturizer (50ml)",
+"price": 26,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://sephora.com",
+"image": "gstatic.com"
+},
+{
+"name": "Sincerely Yours Hit Refresh Soothing & Hydrating Serum Mist",
+"price": 24,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://sephora.com",
+"image": "gstatic.com"
+},
+{
+"name": "Hollister Feel Good Foldover Waist Baggy Sweatpants",
+"price": 45,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://hollisterco.com",
+"image": "gstatic.com"
+},
+{
+"name": "Hollister Faux Fur Trim Twill Toggle Jacket (Light Brown Lace)",
+"price": 120,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://hollisterco.com",
+"image": "gstatic.com"
+},
+{
+"name": "Hollister Feel Good Foldover Waist Baggy Sweatpants (grey)",
+"price": 45,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://hollisterco.com",
+"image": "gstatic.com"
+},
+{
+"name": "Hollister Andi Adjustable Waist Ultra Low-Rise Super Baggy Jeans",
+"price": 55,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://hollisterco.com",
+"image": "gstatic.com"
+},
+{
+"name": "Urban Outfitters Out From Under Bec Plunging Surplice Cropped Cami (Black + White)",
+"price": 25,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://urbanoutfitters.com",
+"image": "gstatic.com"
+},
+{
+"name": "Urban Outfitters Out From Under Bec Fitted Cardigan (Stripe)",
+"price": 30,
+"tags":,
+"who":,
+"notes": "",
+"link": "https://urbanoutfitters.com",
+"image": "gstatic.com"
+}
+]
+};
 const key='wishcalc.v1',pinKey=key+'.pin',hostKey=key+'.host';
 let data,shared=false,quiz,step=0,current,seen=[],timeout,session=0;
 const price=n=>'$'+n.toFixed(2).replace(/\.00$/,'');
